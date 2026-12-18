@@ -61,7 +61,7 @@ vsFTPd 2.3.4 is associated with a known backdoor (CVE-2011-2523), and the banner
 Anonymous login was accepted (`230 Login successful`). The directory listing showed only `.` and `..`, so no files or subfolders were visible.
 
 ### Evidence
-![Challenge 10](10.png)
+![Challenge 10](c10.png)
 
 ### Limitations (Interpretation/Analysis)
 Anonymous access lets anyone connect without valid credentials and should be disabled if not needed. No sensitive data was exposed in this listing. Upload permission and file download were not tested.
